@@ -15,7 +15,12 @@
   <summary>ᴏᴘᴇɴ ꜰɪʟᴇ ...</summary>
 </td>
   <p align="center">
-      $\color{#919191}{\textsf{Gozhkada ou Gozh}}$
+    <br>
+      $\color{#919191}{\textsf{Gozhkada ou Gozh}}$ <br>
+    it laz(s) ‎ ‎ — ‎ ‎ occasionally he. <br>
+    19yo ‎ ‎ ‎ eng/fr/spa + weaker ita
+       <br>
+    text
   </p>
 </details>
 
