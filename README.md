@@ -15,7 +15,7 @@
   <summary>ᴏᴘᴇɴ ꜰɪʟᴇ ...</summary>
 </td>
   <p align="center">
-      $\color{#757575}{\textsf{Gozhkada ou Gozh}}$
+      $\color{#919191}{\textsf{Gozhkada ou Gozh}}$
   </p>
 </details>
 
