@@ -17,11 +17,18 @@
   <p align="center">
     <br>
       $\color{#919191}{\textsf{Gozhkada ou Gozh}}$ <br>
-    it laz(s) ‎ ‎ — ‎ ‎ occasionally he. <br>
+    it laz(s) ‎ ‎ — ‎ ‎ occasionally he <br>
     19yo ‎ ‎ ‎ eng/fr/spa + weaker ita
-       <br>
-    text
+    <br>
+    <br>
+    c+h ‎ <b>always</b> ‎ allowed <br>
+    w2i & party chat pref <br>
+    <br>
+    <br>
+    ponytown's Gotham City 
   </p>
 </details>
 
-<img src="https://i.postimg.cc/8sQpRSVy/Untitled472-20261224132711.png" width="500" alt="divider">
+<img src="https://i.postimg.cc/8sQpRSVy/Untitled472-20261224132711.png" width="500" alt="divider"> 
+<br>
+$\color{#919191}{\textsf{ponytown's Gotham City personified}}$ <br>
