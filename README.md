@@ -24,11 +24,7 @@
     c+h ‎ <b>always</b> ‎ allowed <br>
     w2i & party chat pref <br>
     <br>
-    <br>
-    ponytown's Gotham City 
   </p>
 </details>
 
-<img src="https://i.postimg.cc/8sQpRSVy/Untitled472-20261224132711.png" width="500" alt="divider"> 
-<br>
-$\color{#919191}{\textsf{ponytown's Gotham City personified}}$ <br>
+<img src="https://i.postimg.cc/8sQpRSVy/Untitled472-20261224132711.png" width="500" alt="divider">
