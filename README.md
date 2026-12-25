@@ -6,13 +6,13 @@
 </td>
   <p align="center">
     <br>
-      <img src="https://i.postimg.cc/SssdbnvD/Image-24-12-2026-at-15-21.png" width="300" alt="divider"> <br>
-    [@ponytowndetectivecomicawards](https://github.com/ponytowndetectivecomicawards) <br>
+      <img src="https://i.postimg.cc/SssdbnvD/Image-24-12-2026-at-15-21.png" width="300" alt="divider"> <br> 
+    ponytowndetectivecomicawards <br>
     <br>
     <br>
     <img src="https://i.postimg.cc/5t1DNQNt/Image-25-12-2026-at-14-51.png" width="300" alt="divider"> <br>
     <img src="https://i.postimg.cc/NGVV2zfX/Image-25-12-2026-at-14-52.png" width="300" alt="divider"> <br>
-    [@pt-everypony](https://github.com/pt-everypony) <br>
+    pt-everypony <br>
   </p>
 </details>
 <br>
