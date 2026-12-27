@@ -22,6 +22,10 @@
     <br>
     <img src="https://i.postimg.cc/pVYgfcwL/Image-26-12-2026-at-15-28.png" width="300" alt="divider"> <br>
     pt-fandom <br>
+    <br>
+    <br>
+    <img src="https://i.postimg.cc/3w6Rcysw/Image-27-12-2026-at-16-08.png" width="300" alt="divider"> <br>
+    the-tempist <br>
   </p>
 </details>
 <br>
