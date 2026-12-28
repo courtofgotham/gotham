@@ -30,6 +30,11 @@
     <br>
     <img src="https://i.postimg.cc/1tDZ94jW/Image-27-12-2026-at-17-02.png" width="300" alt="divider"> <br>
     pt-liminal-titles <br>
+    <br>
+    <br>
+    <img src="https://i.postimg.cc/WbcrKqMJ/Image-28-12-2026-at-14-49.png" width="300" alt="divider"> <br>
+    <img src="https://i.postimg.cc/QMdcmLps/Image-28-12-2026-at-14-48.png" width="300" alt="divider"> <br>
+    specters-puppets <br>
   </p>
 </details>
 <br>
